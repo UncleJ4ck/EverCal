@@ -22,7 +22,15 @@ I built this because I wanted a functional calendar that actually looked good on
   - **DE mode:** proper titlebar included for environments like KDE/GNOME.
 
 ## Installation
+[![AUR version](https://img.shields.io/aur/version/evercal?logo=arch-linux&style=flat-square&color=blue)](https://aur.archlinux.org/packages/evercal)
 
+### Arch Linux (AUR)
+EverCal is now available to install directly from the [AUR](https://aur.archlinux.org/packages/evercal):
+
+```bash
+yay -S evercal
+```
+### Manual Installation
 1.  Download `installer.tar.gz` from the [Releases](https://github.com/snes19xx/EverCal/releases) page.
 2.  Extract the archive 
 3.  Run the script based on your needs, `install_wm.sh` if you don't want titlebar (wm mode) or `install_b.sh` if you want titlebar (gnome/kde)
@@ -33,5 +41,4 @@ eg:
 tar -xzvf installer.tar.gz
 cd installer
 sudo ./install_Wm.sh
-
 ```
